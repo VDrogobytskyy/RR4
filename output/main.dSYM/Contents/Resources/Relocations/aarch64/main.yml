@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/volodymyrmac/Documents/vscode/Teoriya_RGR4/output/main'
+relocations:     []
+...
